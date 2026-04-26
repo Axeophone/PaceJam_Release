@@ -1,0 +1,24 @@
+{
+  "originHash" : "790bc3be0d27b31297e26099b49b35604d0cd91d3044fc1dc737e3b2abe5ca0d",
+  "pins" : [
+    {
+      "identity" : "fmdb",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ccgus/fmdb",
+      "state" : {
+        "revision" : "1227a3fa2b9916bfd75fe380eb45cd210e69e251",
+        "version" : "2.7.12"
+      }
+    },
+    {
+      "identity" : "ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/spotify/ios-sdk",
+      "state" : {
+        "branch" : "master",
+        "revision" : "0b3e54771738ad5e64f22c8e5e19ca76d6becc6c"
+      }
+    }
+  ],
+  "version" : 3
+}
